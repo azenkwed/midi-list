@@ -7,7 +7,11 @@ A small, open-source Windows utility that detects and lists MIDI input and outpu
 
 ## Get the app
 
-For a portable Windows x64 build, open [GitHub Actions](https://github.com/azenkwed/midi-list/actions/workflows/build.yml), select a successful run on `main`, and download the `midi-list-win-x64` artifact. Extract the ZIP and open `MidiList.exe`. GitHub requires you to sign in to download workflow artifacts, and artifacts expire according to the repository's retention settings. You can also build from source below.
+[**Download MIDI List for Windows x64**](https://github.com/azenkwed/midi-list/releases/latest/download/MidiList-win-x64.exe)
+
+Open the downloaded executable to run the app. For a ZIP containing the app, license, and README, or to verify SHA-256 checksums, see the [latest release](https://github.com/azenkwed/midi-list/releases/latest). Release downloads are public and do not require a GitHub account.
+
+Development builds are also available from successful [GitHub Actions runs](https://github.com/azenkwed/midi-list/actions/workflows/build.yml) as the `midi-list-win-x64` artifact; these require GitHub sign-in and expire according to the repository's retention settings.
 
 The portable build includes .NET. It does not need an installer or administrator access. Builds are unsigned; there is no code-signing certificate bundled with this project.
 
