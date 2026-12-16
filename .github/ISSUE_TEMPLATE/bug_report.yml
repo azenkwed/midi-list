@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a detection, export, or interface problem.
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Explain what you expected and what the app showed instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11, version and build
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version or commit
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Controller and driver
+      description: Include the model, driver version, expected ports, and whether another MIDI app sees them.
+  - type: textarea
+    id: details
+    attributes:
+      label: Errors, screenshots, or JSON
+      description: Remove private information before posting attachments or exported device names.
